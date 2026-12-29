@@ -147,13 +147,82 @@ const projects = [
 
     icon: <Activity size={25} strokeWidth={1.6} />,
 
-    image: '/images/projects/dashboard.jpeg',
+    image: '/images/projects/a.jpeg',
+
+    video: '/images/projects/video4.webm',
 
     link:
       'https://github.com/maryamkhanum0632/monitorx-server-monitoring',
 
     tone: 'blue'
   }
+
+  ,
+  {
+    number: '05',
+    title: 'EXPENSE TRACKER DEVOPS PROJECT',
+    category: 'CI/CD / CONTAINERIZATION / MONITORING',
+
+    description:
+      'Built and containerized a React Expense Tracker application using Docker, Docker Compose and Nginx. Automated builds with GitHub Actions and Jenkins, and monitored container resources using Prometheus and Grafana.',
+
+    stack: [
+      'React',
+      'Docker',
+      'Docker Compose',
+      'Nginx',
+      'GitHub Actions',
+      'Jenkins',
+      'Prometheus',
+      'Grafana'
+    ],
+
+    icon: <Activity size={25} strokeWidth={1.6} />,
+
+    image: '/images/projects/m.jpeg',
+
+    video: '/images/projects/video5.webm',
+
+    link:
+      'https://github.com/maryamkhanum0632/expense-tracker',
+
+    tone: 'lime'
+  }
+
+
+  ,
+  {
+    number: '06',
+    title: 'DEVOPSX AUTOMATION PLATFORM',
+    category: 'END-TO-END DEVOPS / AUTOMATION',
+
+    description:
+      'Built a DevOps automation platform demonstrating CI/CD, Docker containerization, Jenkins pipelines, Terraform infrastructure provisioning, Ansible automation, Kubernetes manifests, Prometheus monitoring, Grafana dashboards and centralized logging.',
+
+    stack: [
+      'Docker',
+      'Jenkins',
+      'GitHub Actions',
+      'Terraform',
+      'Ansible',
+      'Kubernetes',
+      'Prometheus',
+      'Grafana',
+      'Loki'
+    ],
+
+    icon: <Workflow size={25} strokeWidth={1.6} />,
+
+    image: '/images/projects/6.jpeg',
+
+    video: '/images/projects/video6.webm',
+
+    link:
+      'https://github.com/maryamkhanum0632/DevOpsX',
+
+    tone: 'orange'
+  }
+
 
 ];
 
